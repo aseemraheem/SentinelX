@@ -38,11 +38,6 @@ The project focuses on making network monitoring and device management easier fo
 - **Flask Backend** – Python-powered web application.
 - **User-Friendly Interface** – Simple dashboard for network administration.
 
-## 🖥️ Dashboard Preview
-
-<p align="center">
-  <img src="screenshots/dashboard.png" alt="SentinelX Dashboard" width="100%">
-</p>
 
 ## 🛠️ Technology Stack
 
