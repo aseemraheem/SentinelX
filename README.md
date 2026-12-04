@@ -1,51 +1,177 @@
-# SentinelX — Network Monitoring & Access Control
+# 🛡️ SentinelX
 
-SentinelX is a local defensive dashboard for networks and devices you own or are authorized to administer. It captures packet **metadata only** on the computer running it and can discover nearby LAN devices from the local ARP table.
+### Smart Local Network Monitoring & Device Access Control System
 
-## Windows 10/11 setup
+\<p align="center">   \<strong>Monitor. Analyze. Protect.\</strong> \</p>
 
-1. Install Python 3.11 or newer.
-2. Install [Npcap](https://npcap.com/) and enable **WinPcap API-compatible mode** during setup.
-3. Open PowerShell using **Run as administrator**.
-4. Change directory to this project folder, then run:
+\<p align="center">   A Python-based network monitoring and device management system designed to help users monitor connected devices, observe network activity, and manage device access through a centralized dashboard. \</p>
+
+\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   ![Flask]\([https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask))   ![Cybersecurity]\([https://img.shields.io/badge/Domain-Cybersecurity-red](https://img.shields.io/badge/Domain-Cybersecurity-red))   ![Status]\([https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange))   ![License]\([https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)) \</p>
+
+---
+
+## 🚀 Overview
+
+**SentinelX** is a local network monitoring and device access management project built using Python and Flask.
+
+The main goal is to provide a centralized dashboard where users can monitor devices connected to their local network and manage network access through simple controls.
+
+Instead of relying entirely on complicated networking tools, SentinelX aims to provide a user-friendly interface for understanding and managing a home or small laboratory network.
+
+## ✨ Key Features
+
+- **Device Monitoring** – View and manage devices connected to the local network.
+- **Network Dashboard** – Access network information through a centralized web interface.
+- **Device Access Control** – Designed to support allowing or blocking device access.
+- **Monitoring Controls** – Start and manage network monitoring through dashboard controls.
+- **Device Management** – Organize and inspect connected network devices.
+- **Flask Backend** – Lightweight Python-based web application.
+- **Responsive Interface** – Designed for convenient dashboard access.
+
+## 🖥️ Dashboard Preview
+
+> Add your actual dashboard screenshot here.
+
+```md
+![SentinelX Dashboard](screenshots/dashboard.png)
+```
+
+## 🛠️ Technology Stack
+
+| Technology       | Purpose                         |
+| ---------------- | ------------------------------- |
+| Python           | Core programming language       |
+| Flask            | Backend web framework           |
+| HTML5            | Dashboard structure             |
+| CSS3             | Interface styling               |
+| JavaScript       | Frontend interactions           |
+| Networking Tools | Network monitoring and analysis |
+| Git & GitHub     | Version control                 |
+
+## 📂 Project Structure
+
+```text
+SentinelX/
+│
+├── app.py
+├── requirements.txt
+├── config.py
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── modules/
+│   └── network monitoring components
+│
+├── screenshots/
+│
+├── .gitignore
+└── README.md
+```
+
+*Note: Update this structure to match your actual project folders.*
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/aseemraheem/SentinelX.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd SentinelX
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate Virtual Environment
+
+**Windows PowerShell:**
 
 ```powershell
-python -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-$env:SENTINELX_ADMIN_PASSWORD = "Choose-A-Strong-Password"
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
 python app.py
 ```
 
-5. Open http://127.0.0.1:5000 and select **Network Monitoring → Start monitoring**.
+### 7. Open in Browser
 
-## Features that are implemented
-
-- Live Scapy packet capture on the selected local network interface.
-- Captures timestamp, source/destination IP, source/destination port, protocol label and packet size.
-- Rolling packet counters and a live packet table.
-- Local LAN device discovery using ARP cache plus a ping sweep of the computer's local `/24` subnet.
-- Administrator login and access-control requests with an audit log.
-- Router status is reported as confirmed only when a supported router adapter confirms it.
-
-## Important limitations
-
-- **This does not automatically reveal every other device's internet traffic.** On normal Wi-Fi/Ethernet networks, a laptop usually sees its own traffic and broadcast/multicast traffic, not all unicast traffic between other devices and the router. To monitor all LAN clients, the router/gateway must provide a supported traffic mirror, packet export, or gateway integration. Wi-Fi monitor mode is hardware/driver-dependent and is not guaranteed by Npcap.
-- HTTPS/TLS content is encrypted. SentinelX does not display message contents, passwords, cookies, or what someone is doing inside an encrypted app/site. It records connection metadata only.
-- Device discovery can miss sleeping devices, clients that do not answer ping, devices on other VLANs/subnets, and clients isolated by Wi-Fi settings.
-- **Automatic blocking is not universally supported.** The default TP-Link/V-SOL mode is manual and never claims that it has blocked a device. Automatic firewall changes are implemented only for compatible OpenWrt routers configured with ubus access.
-- Port scanning, AI anomaly detection, and automated threat detection are not implemented in this build. The dashboard does not invent sample scan results or threat alerts.
-
-## Optional OpenWrt router integration
-
-Only if your router actually runs OpenWrt and has ubus enabled, set these before starting the app:
-
-```powershell
-$env:SENTINELX_ROUTER_TYPE = "openwrt"
-$env:SENTINELX_ROUTER_URL = "http://192.168.1.1"
-$env:SENTINELX_ROUTER_USER = "root"
-$env:SENTINELX_ROUTER_PASSWORD = "Your-Router-Password"
+```text
+http://127.0.0.1:5000
 ```
 
-Do not use these settings for stock TP-Link/V-SOL firmware. Keep the dashboard bound to localhost and use it only on systems you administer.
+## 🎯 Project Objectives
+
+- Develop practical knowledge of computer networking.
+- Understand local network device monitoring.
+- Explore network access management.
+- Build a Python-based cybersecurity utility.
+- Create an interactive dashboard for network administration.
+- Improve practical experience with Flask and network technologies.
+
+## 🔮 Future Improvements
+
+- [ ] Real-time device discovery.
+- [ ] Live network traffic monitoring.
+- [ ] Advanced device identification.
+- [ ] Network activity visualization.
+- [ ] Device connection history.
+- [ ] Alert notifications for new devices.
+- [ ] Improved access control integration.
+- [ ] Network security event logging.
+- [ ] Enhanced dashboard analytics.
+
+## 🔐 Security & Responsible Usage
+
+SentinelX is intended for authorized network administration, educational purposes, and controlled laboratory environments.
+
+Only monitor networks and devices you own or have explicit permission to manage.
+
+Device blocking capabilities depend on the router, network configuration, and supported access-control mechanisms.
+
+## 👨‍💻 Developer
+
+**Aseem Raheem**
+
+Computer Science Student | Cybersecurity & AI Enthusiast
+
+- GitHub: [@aseemraheem](https://github.com/aseemraheem)
+- Portfolio: [aseemraheem.github.io](https://aseemraheem.github.io)
+
+## ⭐ Support
+
+If you find SentinelX interesting, consider giving this repository a ⭐ on GitHub.
+
+Your support encourages further development and improvements.
+
+---
+
+\<p align="center">
+&#x20; \<strong>SentinelX — Your Network. Your Visibility. Your Control.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; Built with ❤️ and Python.
+\</p>
