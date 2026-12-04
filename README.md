@@ -4,9 +4,9 @@
 
 <p align="center">   <strong>Monitor. Analyze. Protect.</strong> </p>
 
-\<p align="center">   A Python-based network monitoring and device management system designed to help users monitor connected devices, observe network activity, and manage device access through a centralized dashboard. \</p>
+<p align="center">   A Python-based network monitoring and device management system designed to help users monitor connected devices, observe network activity, and manage device access through a centralized dashboard. </p>
 
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   ![Flask]\([https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask))   ![Cybersecurity]\([https://img.shields.io/badge/Domain-Cybersecurity-red](https://img.shields.io/badge/Domain-Cybersecurity-red))   ![Status]\([https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange))   ![License]\([https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)) \</p>
+<p align="center">   [Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   [Flask]([https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask))   [Cybersecurity]([https://img.shields.io/badge/Domain-Cybersecurity-red](https://img.shields.io/badge/Domain-Cybersecurity-red))   [Status]([https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange))   [License]([https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)) </p>
 
 ---
 
@@ -168,10 +168,10 @@ Your support encourages further development and improvements.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>SentinelX — Your Network. Your Visibility. Your Control.\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>SentinelX — Your Network. Your Visibility. Your Control.</strong>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; Built with ❤️ and Python.
-\</p>
+</p>
