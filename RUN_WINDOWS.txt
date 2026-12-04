@@ -1,0 +1,22 @@
+SENTINELX — QUICK START (Windows)
+
+1. Install Python 3.11+.
+2. Install Npcap from https://npcap.com/ and tick WinPcap API-compatible mode.
+3. Open PowerShell as Administrator.
+4. Run these commands from the SentinelX project folder:
+
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
+   $env:SENTINELX_ADMIN_PASSWORD = "Choose-A-Strong-Password"
+   python app.py
+
+5. Open http://127.0.0.1:5000
+6. Choose Network Monitoring and click Start monitoring.
+
+IMPORTANT:
+- Captures metadata visible to this computer only. Normal Wi-Fi does not expose every other client's unicast traffic.
+- HTTPS content is encrypted; this app does not reveal private messages or passwords.
+- Default TP-Link/V-SOL router mode is manual. Automatic block/allow is only implemented for compatible OpenWrt routers.
+- Port scanning, AI analysis and threat detection are not implemented in this version.

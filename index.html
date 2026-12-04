@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0b1120">
+    <meta name="description" content="SentinelX - Network Monitoring and Security Dashboard">
+
+    <title>SentinelX | Network Security Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <!-- Google Fonts -->
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    >
+
+    <!-- Main Stylesheet: Flask Root Path -->
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="side" id="side">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            <b>SentinelX</b>
+        </div>
+
+        <nav id="nav"></nav>
+
+        <div class="side-foot">
+
+            <div class="sys">
+                <span class="dot ok"></span>
+                System status:
+                <span id="sysState">Demo mode</span>
+            </div>
+
+            <small>Version 1.0.0</small>
+
+            <div class="user">
+                <span class="avatar">AD</span>
+
+                <div>
+                    <b>Admin</b>
+                    <small>Security analyst</small>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- TOP NAVIGATION -->
+        <header class="top">
+
+            <button
+                class="burger"
+                id="burger"
+                aria-label="Toggle navigation menu"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <label class="search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    id="gsearch"
+                    type="search"
+                    placeholder="Search events, IPs, devices"
+                    autocomplete="off"
+                >
+
+            </label>
+
+            <span class="pill" id="live">
+                <span class="dot off"></span>
+                Monitoring stopped
+            </span>
+
+            <button
+                class="icon"
+                id="bell"
+                aria-label="Notifications"
+            >
+                <i class="fa-regular fa-bell"></i>
+                <em id="bellN">0</em>
+            </button>
+
+            <time id="clock"></time>
+
+            <span class="avatar">AD</span>
+
+        </header>
+
+
+        <!-- DEMO WARNING -->
+        <div class="banner" id="banner">
+            <i class="fa-solid fa-flask"></i>
+            Demo data. Nothing on this screen is captured network activity until the backend is connected.
+        </div>
+
+
+        <!-- DYNAMIC DASHBOARD CONTENT -->
+        <main id="view"></main>
+
+    </div>
+
+
+    <!-- MAIN JAVASCRIPT: Flask Root Path -->
+    <script src="/app.js"></script>
+
+</body>
+</html>
