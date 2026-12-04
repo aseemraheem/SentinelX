@@ -2,51 +2,59 @@
 
 ### Smart Local Network Monitoring & Device Access Control System
 
-<p align="center">   <strong>Monitor. Analyze. Protect.</strong> </p>
+<p align="center">
+  <strong>Monitor. Analyze. Protect.</strong>
+</p>
 
-<p align="center">   A Python-based network monitoring and device management system designed to help users monitor connected devices, observe network activity, and manage device access through a centralized dashboard. </p>
+<p align="center">
+  A Python-based network monitoring and device management system designed to monitor connected devices, observe network activity, and manage device access through a centralized dashboard.
+</p>
 
-<p align="center">   [Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   [Flask]([https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask))   [Cybersecurity]([https://img.shields.io/badge/Domain-Cybersecurity-red](https://img.shields.io/badge/Domain-Cybersecurity-red))   [Status]([https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange))   [License]([https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)) </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-Framework-black?logo=flask" alt="Flask">
+  <img src="https://img.shields.io/badge/Domain-Cybersecurity-red" alt="Cybersecurity">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange" alt="Status">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
 
 ---
 
 ## 🚀 Overview
 
-**SentinelX** is a local network monitoring and device access management project built using Python and Flask.
+**SentinelX** is a local network monitoring and device access management application developed using Python and Flask.
 
-The main goal is to provide a centralized dashboard where users can monitor devices connected to their local network and manage network access through simple controls.
+It provides a centralized dashboard to monitor devices connected to a local network and manage device access through an intuitive interface.
 
-Instead of relying entirely on complicated networking tools, SentinelX aims to provide a user-friendly interface for understanding and managing a home or small laboratory network.
+The project focuses on making network monitoring and device management easier for home networks and educational laboratory environments.
 
 ## ✨ Key Features
 
-- **Device Monitoring** – View and manage devices connected to the local network.
-- **Network Dashboard** – Access network information through a centralized web interface.
-- **Device Access Control** – Designed to support allowing or blocking device access.
-- **Monitoring Controls** – Start and manage network monitoring through dashboard controls.
-- **Device Management** – Organize and inspect connected network devices.
-- **Flask Backend** – Lightweight Python-based web application.
-- **Responsive Interface** – Designed for convenient dashboard access.
+- **Device Monitoring** – Monitor devices connected to the local network.
+- **Network Dashboard** – View network information through a centralized interface.
+- **Device Access Control** – Allow or block device access where supported.
+- **Monitoring Controls** – Start and manage network monitoring.
+- **Device Management** – Inspect and manage connected devices.
+- **Flask Backend** – Python-powered web application.
+- **User-Friendly Interface** – Simple dashboard for network administration.
 
 ## 🖥️ Dashboard Preview
 
-> Add your actual dashboard screenshot here.
-
-```md
-![SentinelX Dashboard](screenshots/dashboard.png)
-```
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="SentinelX Dashboard" width="100%">
+</p>
 
 ## 🛠️ Technology Stack
 
-| Technology       | Purpose                         |
-| ---------------- | ------------------------------- |
-| Python           | Core programming language       |
-| Flask            | Backend web framework           |
-| HTML5            | Dashboard structure             |
-| CSS3             | Interface styling               |
-| JavaScript       | Frontend interactions           |
-| Networking Tools | Network monitoring and analysis |
-| Git & GitHub     | Version control                 |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Flask | Backend framework |
+| HTML5 | Dashboard structure |
+| CSS3 | Interface styling |
+| JavaScript | Frontend interactions |
+| Networking Tools | Network monitoring |
+| Git & GitHub | Version control |
 
 ## 📂 Project Structure
 
@@ -56,25 +64,15 @@ SentinelX/
 ├── app.py
 ├── requirements.txt
 ├── config.py
-│
 ├── templates/
-│   └── index.html
-│
 ├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│
 ├── modules/
-│   └── network monitoring components
-│
 ├── screenshots/
-│
 ├── .gitignore
 └── README.md
 ```
 
-*Note: Update this structure to match your actual project folders.*
+*Folder structure may vary depending on the project version.*
 
 ## ⚙️ Installation & Setup
 
@@ -84,13 +82,13 @@ SentinelX/
 git clone https://github.com/aseemraheem/SentinelX.git
 ```
 
-### 2. Navigate to the Project
+### 2. Open Project Directory
 
 ```bash
 cd SentinelX
 ```
 
-### 3. Create a Virtual Environment
+### 3. Create Virtual Environment
 
 ```bash
 python -m venv .venv
@@ -110,7 +108,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 6. Run the Application
+### 6. Run Application
 
 ```bash
 python app.py
@@ -124,12 +122,11 @@ http://127.0.0.1:5000
 
 ## 🎯 Project Objectives
 
-- Develop practical knowledge of computer networking.
+- Develop practical networking skills.
 - Understand local network device monitoring.
 - Explore network access management.
-- Build a Python-based cybersecurity utility.
-- Create an interactive dashboard for network administration.
-- Improve practical experience with Flask and network technologies.
+- Build a Python-based cybersecurity application.
+- Gain hands-on experience with Flask and web development.
 
 ## 🔮 Future Improvements
 
@@ -138,18 +135,18 @@ http://127.0.0.1:5000
 - [ ] Advanced device identification.
 - [ ] Network activity visualization.
 - [ ] Device connection history.
-- [ ] Alert notifications for new devices.
+- [ ] New device notifications.
 - [ ] Improved access control integration.
-- [ ] Network security event logging.
-- [ ] Enhanced dashboard analytics.
+- [ ] Security event logging.
+- [ ] Advanced dashboard analytics.
 
 ## 🔐 Security & Responsible Usage
 
-SentinelX is intended for authorized network administration, educational purposes, and controlled laboratory environments.
+SentinelX is designed for authorized network administration, educational purposes, and controlled laboratory environments.
 
 Only monitor networks and devices you own or have explicit permission to manage.
 
-Device blocking capabilities depend on the router, network configuration, and supported access-control mechanisms.
+Device access control depends on router capabilities and network configuration.
 
 ## 👨‍💻 Developer
 
@@ -162,16 +159,14 @@ Computer Science Student | Cybersecurity & AI Enthusiast
 
 ## ⭐ Support
 
-If you find SentinelX interesting, consider giving this repository a ⭐ on GitHub.
-
-Your support encourages further development and improvements.
+If you find SentinelX useful or interesting, consider giving this repository a ⭐ on GitHub.
 
 ---
 
 <p align="center">
-&#x20; <strong>SentinelX — Your Network. Your Visibility. Your Control.</strong>
+  <strong>SentinelX — Your Network. Your Visibility. Your Control.</strong>
 </p>
 
 <p align="center">
-&#x20; Built with ❤️ and Python.
+  Built with ❤️ and Python.
 </p>
