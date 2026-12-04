@@ -2,7 +2,7 @@
 
 ### Smart Local Network Monitoring & Device Access Control System
 
-\<p align="center">   \<strong>Monitor. Analyze. Protect.\</strong> \</p>
+<p align="center">   <strong>Monitor. Analyze. Protect.</strong> </p>
 
 \<p align="center">   A Python-based network monitoring and device management system designed to help users monitor connected devices, observe network activity, and manage device access through a centralized dashboard. \</p>
 
